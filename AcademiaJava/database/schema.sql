@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS alunos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nome TEXT NOT NULL,
+    idade INTEGER NOT NULL,
+    peso REAL NOT NULL,
+    altura REAL NOT NULL,
+    objetivo TEXT NOT NULL
+);
